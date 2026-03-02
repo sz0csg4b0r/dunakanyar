@@ -1,0 +1,31 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: yellow;
+    background-image: url(/images/dunakanyar.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.blog{
+    width: 600px;
+    display: block;
+    margin: auto;
+}
+
+.title{
+    font-size: 1.5em;
+    color: rgb(228, 220, 210);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+a{
+    color: rgb(233,155,155)
+}
+
+.text{
+    font-size: 1.2em;
+    line-height: 1.5em;
+    font-variant: small-caps;
+}
+
